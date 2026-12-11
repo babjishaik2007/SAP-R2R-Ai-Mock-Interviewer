@@ -1,0 +1,6 @@
+{
+  "name": "Chanu SK Info Tech - SAP R2R Mock Interview Portal",
+  "description": "Professional SAP R2R end-user mock interview and conceptual assessment portal led by Chanu SK, Founder of Chanu SK Info Tech Pvt Ltd.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
